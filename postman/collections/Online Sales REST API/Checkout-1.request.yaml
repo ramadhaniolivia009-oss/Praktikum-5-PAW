@@ -1,0 +1,33 @@
+$kind: http-request
+name: Checkout
+description: ""
+url: http://127.0.0.1:8000/api/v1/checkout
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \  \"recipient_name\": \"Olivia\",\r
+
+    \  \"phone\": \"08654738765\",\r
+
+    \  \"address\": \"Jl. hoopan, Purwokerto\",\r
+
+    \  \"shipping_service_id\": 1,\r
+
+    \  \"items\": [\r
+
+    \    {\"product_id\": 1, \"quantity\": 2},\r
+
+    \    {\"product_id\": 2, \"quantity\": 1}\r
+
+    \  ]\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{customer_token}}"
+order: 13000
